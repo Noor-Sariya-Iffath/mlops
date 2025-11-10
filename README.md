@@ -1,38 +1,62 @@
-# 🚀 Aqua Analytics - CPU Prediction Dashboard
+# SereneBoard: CPU Prediction and Performance Dashboard
 
-A stunning, modern React dashboard for ML experiment visualization with real-time CPU usage prediction analysis. Built with React, Vite, Material-UI, and Recharts with a beautiful glassmorphic design.
+**SereneBoard** is a clean, pastel-themed web dashboard for monitoring and visualizing machine learning CPU prediction experiments.  
+It provides an intuitive and responsive interface for data scientists and engineers to analyze performance metrics, model runs, and prediction accuracy in real time.
 
-![Dashboard Preview](https://img.shields.io/badge/Status-Production%20Ready-success)
-![Docker](https://img.shields.io/badge/Docker-Enabled-blue)
-![React](https://img.shields.io/badge/React-18.2-61dafb)
-![Material--UI](https://img.shields.io/badge/Material--UI-5.14-007FFF)
+---
 
-## ✨ Features
+## Overview
 
-- 🎨 **Stunning Modern UI** - Glassmorphic design with gradient animations and smooth transitions
-- 📊 **CPU Prediction Table** - Real-time comparison of predicted vs actual CPU usage with accuracy metrics
-- 📈 **Interactive Charts** - Multiple visualization modes (Area, Bar, Scatter, Line charts)
-- 🎯 **Performance Metrics** - RMSE, R² Score, MAE tracking with best run indicators
-- 🔍 **Advanced Filtering** - Search and sort functionality for experiment runs
-- 📱 **Responsive Design** - Optimized for desktop, tablet, and mobile devices
-- 🐳 **Docker Ready** - Fully containerized with production-optimized build
-- ⚡ **Lightning Fast** - Built with Vite for optimal performance
+SereneBoard offers a calm and minimal aesthetic while maintaining analytical clarity.  
+It is built with **React**, **Vite**, and **Material-UI**, and optimized for production with Docker and Nginx.  
+The dashboard presents experiment insights, charts, and metrics in a smooth and interactive layout.
 
-## 🎯 Key Components
+---
 
-### CPU Prediction Analysis
-- **29 Data Points** - Real CPU usage samples with ML predictions
-- **Visual Comparison** - Beautiful area charts showing actual vs predicted values
-- **Accuracy Tracking** - Per-sample and overall accuracy metrics
-- **Color-Coded Status** - Visual indicators for prediction accuracy
+## Features
 
-### Performance Dashboard
-- **Metric Cards** - Animated cards showing RMSE, R², MAE, and total runs
-- **Multi-Mode Charts** - Switch between different visualization styles
-- **Run Details** - Expandable drawer with complete experiment information
-- **Real-Time Updates** - Dynamic data loading and filtering
+- **Modern Pastel UI** – Light, elegant interface with cream and muted tones  
+- **Real-Time CPU Prediction Table** – Displays actual vs predicted values with error tracking  
+- **Dynamic Performance Metrics** – Monitors RMSE, R², and MAE with adaptive cards  
+- **Interactive Charts** – Multiple chart modes for data visualization (line, bar, scatter)  
+- **Experiment Management** – Run tracking, parameter insights, and result comparisons  
+- **Responsive Design** – Fully optimized for desktop, tablet, and mobile devices  
+- **Docker Integration** – Preconfigured for containerized deployment  
+- **High Performance** – Built with Vite for fast builds and optimized loading  
 
-## 🚀 Quick Start
+---
+
+## Architecture Overview
+
+The application is divided into modular components designed for scalability and readability.
+
+### Key Modules
+- **MetricsSummary.jsx** – Displays core ML evaluation metrics (RMSE, R², MAE, Total Runs)  
+- **CPUPredictionTable.jsx** – Compares actual and predicted CPU usage  
+- **ChartsPanel.jsx** – Interactive charting interface using Recharts  
+- **RunsTable.jsx** – Overview of all experiment runs  
+- **DetailsDrawer.jsx** – Detailed view of model configurations and plots  
+- **LayoutShell.jsx** – Controls the dashboard structure and routing  
+- **theme.js** – Defines the pastel color palette and typography  
+
+---
+
+## Technologies Used
+
+| Category | Technology |
+|-----------|-------------|
+| Frontend Framework | React 18.2 |
+| Build Tool | Vite |
+| UI Library | Material-UI 5.14 |
+| Charts | Recharts 2.8 |
+| Styling | Emotion (CSS-in-JS) |
+| Server | Nginx |
+| Containerization | Docker |
+| Font | Plus Jakarta Sans |
+
+---
+
+## Installation and Setup
 
 ### Local Development
 
@@ -42,6 +66,9 @@ npm install
 
 # Start development server
 npm run dev
+
+# Access via
+http://localhost:5173
 
 # Open browser at http://localhost:5173
 ```
@@ -213,28 +240,3 @@ npm run lint     # Run linting (if configured)
 - Browser caching
 - Minified production build
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 🙏 Acknowledgments
-
-- Material-UI team for the excellent component library
-- Recharts team for the charting library
-- React team for the amazing framework
-
-## 📞 Support
-
-For issues, questions, or contributions, please open an issue on GitHub.
-
----
-
-**Made with ❤️ for ML Engineers and Data Scientists**
